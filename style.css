@@ -1,0 +1,129 @@
+  body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+    .top {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      padding: 8px;
+      font-size: 14px;
+    }
+    
+     .by {
+      display:flex;
+       justify-content: left;
+      gap: 20px;
+      padding: 10px;
+      margin:0px;
+      flex-wrap:wrap;
+    }
+    
+    h1{
+      text-align:center;
+      justify-content:center;
+    }
+    h5{
+      text-align:center;
+    }
+    h4{
+      text-align:center;
+    }
+    .top b{
+        background-color: midnightblue;
+        color:white;
+    }
+     .header {
+      display: flex;
+      color:white;
+      
+      flex-wrap: wrap;
+    }
+    nav a {
+      margin: 10px 15px;
+      text-decoration: none;
+      color: midnightblue;
+      font-weight: bold;
+    }
+.notification{
+    height:68px;
+    display:flex;
+     background:white;
+     overflow:hidden;
+}
+
+.notifi{
+    width:260px;
+    display:flex;
+    align-items:center;
+    padding-left:40px;
+    color:white;
+    font-size:21px;
+    font-weight:bold;
+    background:DarkSlateBlue;
+  
+}
+
+.tic{
+    display:flex;
+    align-items:center;
+     padding-left:28px;
+     border-radius:18px;
+     background-color:blue;
+     color:white;
+    animation:scroll 18s linear infinite;
+}
+.content{
+    white-space:nowrap;
+
+    animation:scroll 18s linear infinite;
+}
+@keyframes scroll{
+    from{
+        transform:translateX(10%);
+    }
+
+    to{
+        transform:translateX(-100%);
+    }
+}
+.hp{
+    background:white;
+    padding:10px;
+    border-radius:20px;
+    height:620px;
+}
+.he{
+    height:100%;
+    border-radius:14px;
+    overflow:hidden;
+    position:relative;
+    background:#f4dfe6;
+}
+.hero{
+    width:600px;
+    height:600px;
+    object-fit:cover;
+    display:block;
+}
+.slider-arrow{
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
+    width:48px;
+    height:48px;
+    border-radius:50%;
+    background:Grey;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#555;
+    font-size:40px;
+   
+}
+.left-arrow{
+    left:20px;
+}
+.right-arrow{
+    right:20px;
+}
